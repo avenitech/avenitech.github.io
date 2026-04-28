@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fale Conosco | AveniTech</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+    <link rel="stylesheet" href="./assets/css/style-v6.css">
+    <link rel="stylesheet" href="./assets/css/contato.css">
+    <link rel="stylesheet" href="./assets/css/mobile-navbar-v2.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container navbar">
+            <a href="./index.html" class="logo-link">
+                <div class="logo">
+                    <img src="./assets/img/logo.png" alt="Logo AveniTech" class="logo-img">
+                    <span class="logo-text">Aveni<span class="blue-text">Tech</span></span>
+                </div>
+            </a>
+
+            <div class="nav-actions" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="./servicos.html">Serviços</a></li>
+                    <li><a href="./contato.html">Contato</a></li>
+                </ul>
+                
+                <a href="./abrir-chamado.html" class="btn btn-primary sm desktop-only">Abrir Chamado</a>
+            </div>
+
+            <a href="./abrir-chamado.html" class="btn btn-primary sm mobile-only">Abrir Chamado</a>
+
+            <div class="mobile-menu-icon" id="menuIcon" onclick="toggleMenu()">
+                <i class="ph ph-list icon-open"></i>
+                <i class="ph ph-x icon-close"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container text-center">
+                <h1 class="hero-title fade-in">
+                    Entre em <span class="text-gradient">Contato</span>
+                </h1>
+                <p class="hero-description fade-in delay-1" style="margin-top: 16px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    Estamos prontos para ajudar sua empresa a alcançar novos patamares tecnológicos.
+                </p>
+            </div>
+            <div class="glow-effect" style="top: 20%;"></div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container contact-grid">
+                
+                <div class="contact-info-col fade-in delay-2">
+                    <div class="info-header">
+                        <h2>Informações de <span class="blue-text">Contato</span></h2>
+                        <p>Escolha a melhor forma de entrar em contato conosco. Nossa equipe está sempre disponível para atender você e sua empresa.</p>
+                    </div>
+
+                    <div class="info-cards-grid">
+                        <div class="contact-card">
+                            <div class="card-icon-box">
+                                <i class="ph ph-envelope"></i>
+                            </div>
+                            <div class="card-text">
+                                <h3>E-mail</h3>
+                                <p class="highlight">contato@avenitech.com.br</p>
+                                <span class="sub-text">Resposta em até 24h</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="card-icon-box">
+                                <i class="ph ph-phone"></i>
+                            </div>
+                            <div class="card-text">
+                                <h3>Telefone</h3>
+                                <p class="highlight">(17) 99644-5247</p>
+                                <span class="sub-text">Ligação e Whatsapp</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="card-icon-box">
+                                <i class="ph ph-map-pin"></i>
+                            </div>
+                            <div class="card-text">
+                                <h3>Endereço</h3>
+                                <p class="highlight">Catanduva, SP</p>
+                                <span class="sub-text">Atendimento em todo Brasil</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="card-icon-box">
+                                <i class="ph ph-clock"></i>
+                            </div>
+                            <div class="card-text">
+                                <h3>Horário</h3>
+                                <p class="highlight">Seg - Sex</p>
+                                <span class="sub-text">8h às 18h</span>
+                                <br>
+                                <span class="sub-text">Sáb (8h - 13h)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-col fade-in delay-3">
+                    <div class="form-box">
+                        <h2>Envie uma <span class="blue-text">Mensagem</span></h2>
+                        
+                        <form action="#" class="main-form" id="contactForm">
+                            <div class="form-row">
+                                <div class="input-group">
+                                    <label for="nome">Nome <span style="color: red;">*</span></label>
+                                    <input type="text" id="nome" placeholder="Seu nome" required maxlength="50">
+                                </div>
+                                <div class="input-group">
+                                    <label for="email">E-mail</label>
+                                    <input type="email" id="email" placeholder="seu@email.com" maxlength="200">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="input-group">
+                                    <label for="phone">Telefone <span style="color: red;">*</span></label>
+                                    <input type="tel" id="phone" placeholder="(11) 99999-9999" required maxlength="15">
+                                </div>
+                                <div class="input-group">
+                                    <label for="subject">Assunto <span style="color: red;">*</span></label>
+                                    <input type="text" id="subject" placeholder="Assunto da mensagem" required maxlength="100">
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="message">Mensagem <span style="color: red;">*</span></label>
+                                <textarea id="message" rows="5" placeholder="Conte-nos sobre seu projeto ou ideia, e nos deixe judar!" required maxlength="1000"></textarea>
+                            </div>
+
+                            <div class="checkbox-wrapper">
+                                <input type="checkbox" id="consent" required>
+                                <label for="consent">
+                                    Li e concordo com a 
+                                    <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" target="_blank" rel="noopener noreferrer">Política de Privacidade</a>
+                                    e autorizo o uso dos meus dados para contato (LGPD).
+                                </label>
+                            </div>
+
+                            <div class="captcha-wrapper">
+                                <div class="g-recaptcha" 
+                                    data-sitekey="6LfeXR4sAAAAAHukeD8ZjJguadTnE94GhuyfFiGd" 
+                                    data-theme="dark">
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary lg full-width">
+                                Enviar Mensagem
+                                <i class="ph ph-paper-plane-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="logo-link" style="margin-bottom: 20px; display: inline-flex;">
+                        <div class="logo">
+                            <img src="./assets/img/logo.png" alt="Logo" class="logo-img">
+                            <span class="logo-text">Aveni<span class="blue-text">Tech</span></span>
+                        </div>
+                    </a>
+                    <p class="footer-text">
+                        Transformando negócios através da tecnologia. Soluções inovadoras para o seu crescimento.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Links Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="./index.html">Início</a></li>
+                        <li><a href="./servicos.html">Serviços</a></li>
+                        <li><a href="./contato.html">Contato</a></li>
+                        <li><a href="./abrir-chamado.html">Abrir Chamado</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Serviços</h3>
+                    <ul class="footer-links">
+                        <li><a href="./servicos.html">Desenvolvimento Web</a></li>
+                        <li><a href="./servicos.html">Infraestrutura de TI</a></li>
+                        <li><a href="./servicos.html">Hospedagem em Nuvem</a></li>
+                        <li><a href="./servicos.html">Suporte Técnico</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contato</h3>
+                    <ul class="footer-contact">
+                        <li><i class="ph ph-envelope"></i> contato@avenitech.com.br</li>
+                        <li><i class="ph ph-phone"></i> (17) 99644-5247</li>
+                        <li><i class="ph ph-map-pin"></i> São Paulo, SP</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aveni Tech. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cardModal" class="modal-overlay">
+        <div class="modal-content" id="modalContent">
+            <button class="close-btn" onclick="closeCardModal()">
+                <i class="ph ph-x"></i>
+            </button>
+            <div id="modalInner"></div>
+        </div>
+    </div>
+
+    <script src="./assets/js/script-v2.js"></script>
+    <script src="./assets/js/card.js"></script> 
+    <script src="./assets/js/contato.js"></script>
+    <a href="https://wa.me/17996445247" class="whatsapp-float" target="_blank">
+        <i class="ph ph-whatsapp-logo"></i>
+    </a>
+</body>
+</html>

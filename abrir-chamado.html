@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abrir Chamado | AveniTech</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="stylesheet" href="./assets/css/style-v6.css">
+    <link rel="stylesheet" href="./assets/css/abrir-chamado.css">
+    <link rel="stylesheet" href="./assets/css/mobile-navbar-v2.css">
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="container navbar">
+            <a href="./index.html" class="logo-link">
+                <div class="logo">
+                    <img src="./assets/img/logo.png" alt="Logo AveniTech" class="logo-img">
+                    <span class="logo-text">Aveni<span class="blue-text">Tech</span></span>
+                </div>
+            </a>
+
+            <div class="nav-actions" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="./servicos.html">Serviços</a></li>
+                    <li><a href="./contato.html">Contato</a></li>
+                </ul>
+                
+                <a href="./abrir-chamado.html" class="btn btn-primary sm desktop-only">Abrir Chamado</a>
+            </div>
+
+            <a href="./abrir-chamado.html" class="btn btn-primary sm mobile-only">Abrir Chamado</a>
+
+            <div class="mobile-menu-icon" id="menuIcon" onclick="toggleMenu()">
+                <i class="ph ph-list icon-open"></i>
+                <i class="ph ph-x icon-close"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="steps-section">
+            <div class="container steps-container">
+                <div class="step-item">
+                    <div class="step-icon"><i class="ph ph-file-text"></i></div>
+                    <div class="step-text">
+                        <strong>Descreva o Problema</strong>
+                        <span>Preencha o formulário com detalhes</span>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-icon"><i class="ph ph-lightning"></i></div>
+                    <div class="step-text">
+                        <strong>Análise Rápida</strong>
+                        <span>Nossa equipe avalia o chamado</span>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-icon"><i class="ph ph-headset"></i></div>
+                    <div class="step-text">
+                        <strong>Atendimento</strong>
+                        <span>Técnico entra em contato</span>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-icon"><i class="ph ph-check-circle"></i></div>
+                    <div class="step-text">
+                        <strong>Resolução</strong>
+                        <span>Problema solucionado</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ticket-section">
+            <div class="container">
+                <div class="ticket-card fade-in">
+                    
+                    <div class="card-header">
+                        <div class="icon-box-sm">
+                            <i class="ph ph-file-plus"></i>
+                        </div>
+                        <div class="header-text">
+                            <h2>Novo Chamado</h2>
+                            <p>Preencha os dados abaixo</p>
+                        </div>
+                    </div>
+
+                    <form id="ticketForm" class="ticket-form">
+                        
+                        <h3 class="form-section-title">DADOS DO SOLICITANTE</h3>
+                        <div class="form-grid-2">
+                            <div class="input-group">
+                                <label for="nome">Nome <span style="color: red;">*</span></label>
+                                <input type="text" id="nome" placeholder="Seu nome" required maxlength="50">
+                            </div>
+                            <div class="input-group">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" placeholder="seu@email.com" maxlength="100">
+                            </div>
+                            <div class="input-group">
+                                <label for="phone">Telefone <span style="color: red;">*</span></label>
+                                <input type="tel" id="phone" placeholder="(11) 99999-9999" required maxlength="15">
+                            </div>
+                            <div class="input-group">
+                                <label for="empresa">Empresa</label>
+                                <input type="text" id="empresa" placeholder="Nome da empresa" maxlength="50">
+                            </div>
+                        </div>
+
+                        <h3 class="form-section-title" style="margin-top: 30px;">DETALHES DO CHAMADO</h3>
+
+                        <div class="input-group full-width">
+                            <label for="categoria">Categoria <span style="color: red;">*</span></label>
+                            <select id="categoria" required>
+                                <option value="" disabled selected>Selecione a categoria</option>
+                                <option value="hardware">Hardware / Equipamentos</option>
+                                <option value="software">Software / Sistemas</option>
+                                <option value="rede">Rede / Internet</option>
+                                <option value="acessos">Acessos / Senhas</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group full-width">
+                            <label for="assunto">Assunto <span style="color: red;">*</span></label>
+                            <input type="text" id="assunto" placeholder="Resumo do problema" required maxlength="100">
+                        </div>
+
+                        <div class="input-group full-width">
+                            <label for="descricao">Descrição Detalhada <span style="color: red;">*</span></label>
+                            <textarea id="descricao" rows="5" placeholder="Descreva o problema com o máximo de detalhes possível. Inclua mensagens de erro, quando começou, o que estava fazendo, etc." required maxlength="2000"></textarea>
+                        </div>
+
+                        <div class="input-group full-width">
+                            <label for="anexo">Anexar Arquivo (Opcional)</label>
+                            <div class="file-upload-container">
+                                <label for="anexo" class="file-upload-label">
+                                    <i class="ph ph-upload-simple"></i>
+                                    <span>Clique para escolher um arquivo</span>
+                                </label>
+                                <input type="file" id="anexo" accept=".png, .jpg, .jpeg, .pdf, .xlsx, .docx, .txt">
+                                <div id="file-info" class="file-info" style="display: none;">
+                                    <span id="file-name">nome-do-arquivo.ext</span>
+                                    <button type="button" id="remove-file" title="Remover arquivo">
+                                        <i class="ph ph-x"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="field-help">Adicione Imagens, Documentos. Máx: 5MB.</p>
+                        </div>
+
+                        <div class="info-box">
+                            <i class="ph ph-clock"></i>
+                            <div class="info-content">
+                                <strong>Tempo de Resposta</strong>
+                                <p>Chamados críticos: até 1 hora • Alta prioridade: até 4 horas • Média: até 8 horas • Baixa: até 24 horas</p>
+                            </div>
+                        </div>
+
+                        <div class="security-area">
+                            <div class="checkbox-wrapper">
+                                <input type="checkbox" id="consent" required>
+                                <label for="consent">
+                                    Li e concordo com a <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" target="_blank">Política de Privacidade</a> e autorizo o uso dos meus dados para contato (LGPD).
+                                </label>
+                            </div>
+                            
+                            <div class="captcha-wrapper">
+                                <div class="g-recaptcha" data-sitekey="6LfeXR4sAAAAAHukeD8ZjJguadTnE94GhuyfFiGd" data-theme="dark"></div>
+                            </div>        
+                        </div>
+
+                        <button type="submit" class="btn btn-primary lg full-width">
+                            Abrir Chamado
+                            <i class="ph ph-paper-plane-right"></i>
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aveni Tech. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/script-v2.js"></script>
+    <script src="./assets/js/abrir-chamado.js"></script> 
+    <a href="https://wa.me/17996445247" class="whatsapp-float" target="_blank">
+        <i class="ph ph-whatsapp-logo"></i>
+    </a>
+</body>
+</html>

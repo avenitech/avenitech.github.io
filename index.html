@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AveniTech | Tecnologia</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="stylesheet" href="./assets/css/style-v6.css">
+    <link rel="stylesheet" href="./assets/css/mobile-navbar-v2.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="container navbar">
+            <a href="#" class="logo-link">
+                <div class="logo">
+                    <img src="./assets/img/logo.png" alt="Logo AveniTech" class="logo-img">
+                    <span class="logo-text">Aveni<span class="blue-text">Tech</span></span>
+                </div>
+            </a>
+
+            <div class="nav-actions" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="./contato.html">Contato</a></li>
+                    <li class="desktop-only dropdown">
+                        <a href="#" class="dropbtn">
+                            Downloads <i class="ph ph-caret-down" style="font-size: 14px; margin-left: 5px;"></i>
+                        </a>
+                        <div class="dropdown-content">
+                            <a href="/anydesk" target="_blank">
+                                <i class="ph ph-desktop-tower"></i> AnyDesk
+                            </a>
+
+                            <a href="/teamviewer" target="_blank">
+                                <i class="ph ph-arrows-left-right"></i> TeamViewer
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+                
+                <a href="./abrir-chamado.html" class="btn btn-primary sm desktop-only">Abrir Chamado</a>
+            </div>
+
+            <a href="./abrir-chamado.html" class="btn btn-primary sm mobile-only">Abrir Chamado</a>
+
+            <div class="mobile-menu-icon" id="menuIcon" onclick="toggleMenu()">
+                <i class="ph ph-list icon-open"></i>
+                <i class="ph ph-x icon-close"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+
+                <div class="badge fade-in">
+                    <i class="ph ph-lightning"></i>
+                    <span>Gestão de TI e Infraestrutura</span>
+                </div>
+
+                <h1 class="hero-title fade-in delay-1">
+                    Gestão de TI e infraestrutura <br>
+                    <span class="text-gradient">para empresas que não podem parar</span>
+                </h1>
+
+                <p class="hero-description fade-in delay-2">
+                    Suporte técnico, infraestrutura, monitoramento e soluções web para pequenas e médias empresas em Catanduva e região, com atendimento remoto em todo o Brasil.
+                </p>
+
+                <div class="hero-buttons fade-in delay-3">
+                    <a href="./contato.html"  class="btn btn-primary lg">
+                        Solicitar avaliação inicial
+                        <i class="ph ph-arrow-right"></i>
+                    </a>
+                    <a href="#servicos" class="btn btn-outline lg">
+                        Ver planos e serviços
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="glow-effect"></div>
+        </section>
+
+        <section id="servicos" class="services">
+            <div class="container">
+
+                <div class="section-header fade-in">
+                    <h2 class="section-title">Nossos <span class="text-gradient">Serviços</span></h2>
+                    <p class="section-subtitle">
+                        Soluções de TI pensadas para manter sua empresa estável, segura e produtiva
+                    </p>
+                </div>
+
+                <div class="services-grid">
+
+                    <div class="service-card scroll-reveal delay-0">
+                        <div class="card-icon">
+                            <i class="ph ph-hard-drives"></i>
+                        </div>
+                        <h3>Infraestrutura de TI</h3>
+                        <p>Implementação e gestão de servidores, redes e ambientes de TI para garantir estabilidade, desempenho e continuidade do negócio.</p>
+                    </div>
+		
+		   <div class="service-card scroll-reveal delay-1">
+                        <div class="card-icon">
+                            <i class="ph ph-headset"></i>
+                        </div>
+                        <h3>Suporte Técnico</h3>
+                        <p>Suporte técnico remoto e presencial para manter estações, usuários e sistemas funcionando no dia a dia da empresa.</p>
+                    </div>			
+
+                    <div class="service-card scroll-reveal delay-1">
+                        <div class="card-icon">
+                            <i class="ph ph-shield-check"></i>
+                        </div>
+                        <h3>Segurança Digital</h3>
+                        <p>Aplicação de boas práticas de segurança, firewall e monitoramento para reduzir riscos e proteger os sistemas da empresa.</p>
+                    </div>
+
+                    <div class="service-card scroll-reveal delay-2">
+                        <div class="card-icon">
+                            <i class="ph ph-code"></i>
+                        </div>
+                        <h3>Desenvolvimento Web</h3>
+                        <p>Criação de sites profissionais e sistemas web, integrados à infraestrutura da empresa, com foco em desempenho e confiabilidade.</p>
+                    </div>
+					
+                </div>
+
+                <div class="services-footer fade-in">
+                    <a href="./servicos.html" class="btn btn-outline lg">
+                        Ver Todos Planos e Serviços
+                        <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="why-choose">
+            <div class="container choose-container">
+
+                <div class="choose-text scroll-reveal delay-0">
+                    <h2 class="section-title" style="text-align: left;">
+                        Por que escolher a <span class="text-gradient">Aveni Tech?</span>
+                    </h2>
+                    <p class="hero-description" style="margin-bottom: 30px;">
+                        Atuamos como parceiros de TI, oferecendo suporte, infraestrutura e segurança para 
+						empresas que precisam de estabilidade, atendimento próximo e contratos claros.
+                    </p>
+
+                    <ul class="benefits-list">
+                        <li>
+                            <i class="ph ph-check-circle"></i>
+                            Atendimento próximo e transparente
+                        </li>
+                        <li>
+                            <i class="ph ph-check-circle"></i>
+                            Contratos claros e escopo definido
+                        </li>
+                        <li>
+                            <i class="ph ph-check-circle"></i>
+                            Foco em prevenção e estabilidade
+                        </li>
+                        <li>
+                            <i class="ph ph-check-circle"></i>
+                            Suporte técnico contínuo
+                        </li>
+                    </ul>
+
+                    <a href="./contato.html" class="btn btn-primary lg" style="margin-top: 30px;">
+                        Solicitar avaliação inicial
+                        <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="choose-grid">
+
+                    <div class="choose-card scroll-reveal delay-0">
+                        <div class="card-icon">
+                            <i class="ph ph-globe"></i>
+                        </div>
+                        <h3>Atendimento Nacional (Remoto)</h3>
+                        <p>Suporte técnico remoto para empresas em todo 
+						o Brasil, com atendimento presencial em Catanduva e região.</p>
+                    </div>
+
+                    <div class="choose-card scroll-reveal delay-1">
+                        <div class="card-icon">
+                            <i class="ph ph-users"></i>
+                        </div>
+                        <h3>Equipe Especializada em TI</h3>
+                        <p>Profissionais focados em infraestrutura, suporte e segurança empresarial.</p>
+                    </div>
+
+                    <div class="choose-card scroll-reveal delay-2">
+                        <div class="card-icon">
+                            <i class="ph ph-shield-check"></i>
+                        </div>
+                        <h3>Segurança e Boas Práticas</h3>
+                        <p>Adoção de boas práticas, firewall e monitoramento para reduzir riscos.</p>
+                    </div>
+
+                    <div class="choose-card scroll-reveal delay-3">
+                        <div class="card-icon">
+                            <i class="ph ph-lightning"></i>
+                        </div>
+                        <h3>Estabilidade e Desempenho</h3>
+                        <p>Ambientes planejados para funcionar com previsibilidade e alta disponibilidade.</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container cta-container scroll-reveal delay-0">
+                <h2 class="section-title">
+                    Precisa de uma TI mais <span class="blue-text">estável </span> e <span class="blue-text">segura</span>?
+                </h2>
+                <p class="cta-description">
+                    Fale com a AveniTech e entenda como podemos cuidar do suporte, infraestrutura e 
+					segurança da sua empresa, de forma remota ou presencial.
+                </p>
+                <div class="cta-buttons">
+                    <a href="./contato.html" class="btn btn-primary lg">
+                        Solicitar avaliação inicial 
+                        <i class="ph ph-arrow-right"></i>
+                    </a>
+                    <a href="https://wa.me/5517996445247?text=Olá, gostaria de mais informações ou solicitar um orçamento" target="_blank" class="btn btn-outline lg">
+                        Falar com um especialista
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                
+                <div class="footer-col">
+                    <a href="#" class="logo-link" style="margin-bottom: 20px; display: inline-flex;">
+                        <div class="logo">
+                            <img src="./assets/img/logo.png" alt="Logo" class="logo-img">
+                            <span class="logo-text">Aveni<span class="blue-text">Tech</span></span>
+                        </div>
+                    </a>
+                    <p class="footer-text">
+                        Transformando negócios através da tecnologia. Soluções inovadoras para o seu crescimento.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Links Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Início</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="./contato.html">Contato</a></li>
+                        <li><a href="./abrir-chamado.html">Abrir Chamado</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Serviços</h3>
+                    <ul class="footer-links">
+                        <li><a href="./servicos.html">Infraestrutura de TI</a></li>
+                        <li><a href="./servicos.html">Suporte Técnico</a></li>
+                        <li><a href="./servicos.html">Segurança Digital</a></li>
+                        <li><a href="./servicos.html">Desenvolvimento Web</a></li>
+			<li><a href="./servicos.html">Hospedagem de Sites</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contato</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="ph ph-envelope"></i>
+                            contato@avenitech.com.br
+                        </li>
+                        <li>
+                            <i class="ph ph-phone"></i>
+                            (17) 99644-5247
+                        </li>
+                        <li>
+                            <i class="ph ph-map-pin"></i>
+                            Catanduva, SP
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aveni Tech. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/script-v2.js"></script>
+    <script src="./assets/js/card.js"></script>
+
+    <a href="https://wa.me/17996445247" class="whatsapp-float" target="_blank">
+        <i class="ph ph-whatsapp-logo"></i>
+    </a>
+</body>
+
+<div id="cardModal" class="modal-overlay">
+    <div class="modal-content" id="modalContent">
+        <button class="close-btn" onclick="closeCardModal()">
+            <i class="ph ph-x"></i>
+        </button>
+        <div id="modalInner"></div>
+    </div>
+</div>
+
+</html>

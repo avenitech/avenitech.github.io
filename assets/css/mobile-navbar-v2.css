@@ -1,0 +1,111 @@
+.mobile-only {
+    display: none !important;
+}
+
+.desktop-only {
+    display: inline-flex !important;
+}
+
+.mobile-menu-icon {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .mobile-only {
+        display: inline-flex !important;
+        margin-left: auto;   
+        margin-right: 15px;  
+        font-size: 0.8rem;   
+        padding: 8px 12px;
+        white-space: nowrap; 
+    }
+
+    .desktop-only {
+        display: none !important;
+    }
+
+    .mobile-menu-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        width: 32px;
+        height: 32px;
+        font-size: 2rem;
+        cursor: pointer;
+        color: #fff;
+        z-index: 1001;
+    }
+
+    .mobile-menu-icon > * {
+        position: absolute;
+        inset: 0;
+        margin: auto;
+        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .mobile-menu-icon > :first-child {
+        display: block !important;
+        transform: rotate(0deg);
+    }
+
+    .mobile-menu-icon > :last-child {
+        display: none !important;
+        transform: rotate(-90deg);
+    }
+
+    .mobile-menu-icon.active > :first-child {
+        display: none !important;
+        transform: rotate(90deg);
+    }
+
+    .mobile-menu-icon.active > :last-child {
+        display: block !important;
+        transform: rotate(0deg);
+    }
+
+    .nav-actions {
+        position: fixed;
+        top: 72px;
+        right: -100%;
+        width: 70%; 
+        height: calc(100vh - 72px);
+        
+        background: rgba(2, 11, 22, 0.8);
+        -webkit-backdrop-filter: blur(30px);
+        backdrop-filter: blur(30px);
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start; 
+        align-items: center;
+        
+        padding-top: 40px;
+        gap: 2rem;
+        
+        transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: -5px 10px 15px rgba(0,0,0,0.5);
+        z-index: 1000;
+    }
+
+    .nav-actions.active {
+        right: 0;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        width: 100%;
+    }
+
+    .nav-links li a {
+        font-size: 1.3rem;
+        color: #e0e0e0;
+    }
+}
+
+/*  teste  */

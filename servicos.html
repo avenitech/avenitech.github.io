@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossos Serviços | AveniTech</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="stylesheet" href="./assets/css/style-v6.css">
+    <link rel="stylesheet" href="./assets/css/servicos.css">
+    <link rel="stylesheet" href="./assets/css/mobile-navbar-v2.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container navbar">
+            <a href="./index.html" class="logo-link">
+                <div class="logo">
+                    <img src="./assets/img/logo.png" alt="Logo AveniTech" class="logo-img">
+                    <span class="logo-text">Aveni<span class="blue-text">Tech</span></span>
+                </div>
+            </a>
+
+            <div class="nav-actions" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="./servicos.html">Serviços</a></li>
+                    <li><a href="./contato.html">Contato</a></li>
+                </ul>
+                
+                <a href="./abrir-chamado.html" class="btn btn-primary sm desktop-only">Abrir Chamado</a>
+            </div>
+
+            <a href="./abrir-chamado.html" class="btn btn-primary sm mobile-only">Abrir Chamado</a>
+
+            <div class="mobile-menu-icon" id="menuIcon" onclick="toggleMenu()">
+                <i class="ph ph-list icon-open"></i>
+                <i class="ph ph-x icon-close"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container text-center">
+                <h1 class="hero-title fade-in">
+                    Nossos <span class="text-gradient">Serviços</span>
+                </h1>
+                <p class="hero-description fade-in delay-1" style="margin-top: 16px; max-width: 700px; margin-left: auto; margin-right: auto;">
+                    Soluções de TI pensadas para manter sua empresa estável, segura e produtiva
+                </p>
+            </div>
+            <div class="glow-effect" style="top: 20%;"></div>
+        </section>
+
+        <section class="services-list">
+            <div class="container services-page-grid">
+                
+                <div class="service-detail-card scroll-reveal delay-0">
+                    <div class="card-header-row">
+                        <div class="card-icon-box">
+                            <i class="ph ph-hard-drives"></i>
+                        </div>
+                        <h3>Infraestrutura de TI</h3>
+                    </div>
+                    <p class="card-desc">
+                        Oferecemos serviços de infraestrutura de TI voltados para empresas que precisam de ambientes organizados, estáveis e com suporte contínuo.
+						Atuamos na implementação e gestão de servidores, redes e ambientes tecnológicos, garantindo que a TI acompanhe o crescimento do negócio com segurança e previsibilidade.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="ph ph-check-circle"></i> Servidores e redes</li>
+                        <li><i class="ph ph-check-circle"></i> Virtualização de ambientes</li>
+                        <li><i class="ph ph-check-circle"></i> Monitoramento da infraestrutura</li>
+                        <li><i class="ph ph-check-circle"></i> Organização e padronização do ambiente de TI</li>
+                    </ul>
+                </div>
+
+                <div class="service-detail-card scroll-reveal delay-1">
+                    <div class="card-header-row">
+                        <div class="card-icon-box">
+                            <i class="ph ph-headset"></i>
+                        </div>
+                        <h3>Suporte Técnico</h3>
+                    </div>
+                    <p class="card-desc">
+                        Nosso suporte técnico é pensado para manter o dia a dia da empresa funcionando sem interrupções. 
+						Atendemos usuários, estações e sistemas com suporte remoto e presencial,sempre com escopo definido e foco na rápida resolução de problemas operacionais.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="ph ph-check-circle"></i> Suporte técnico remoto</li>
+                        <li><i class="ph ph-check-circle"></i> Suporte presencial (conforme contrato)</li>
+                        <li><i class="ph ph-check-circle"></i> Atendimento a usuários e estações de trabalho</li>
+                        <li><i class="ph ph-check-circle"></i> Resolução de incidentes do dia a dia</li>
+                    </ul>
+                </div>
+
+                <div class="service-detail-card scroll-reveal delay-2">
+                    <div class="card-header-row">
+                        <div class="card-icon-box">
+                            <i class="ph ph-shield-check"></i>
+                        </div>
+                        <h3>Segurança Digital</h3>
+                    </div>
+                    <p class="card-desc">
+                        Atuamos na aplicação de boas práticas de segurança da informação para reduzir riscos e proteger os sistemas da empresa. 
+						Nosso foco é criar ambientes mais seguros por meio de controles adequados, firewall e orientação técnica, sem promessas irreais ou soluções genéricas.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="ph ph-check-circle"></i> Firewall e controle de acessos</li>
+                        <li><i class="ph ph-check-circle"></i> Boas práticas de segurança da informação</li>
+                        <li><i class="ph ph-check-circle"></i> Monitoramento básico de eventos</li>
+                        <li><i class="ph ph-check-circle"></i> Organização de acessos e permissões</li>
+                    </ul>
+                </div>
+				
+				<div class="service-detail-card scroll-reveal delay-3">
+                    <div class="card-header-row">
+                        <div class="card-icon-box">
+                            <i class="ph ph-code"></i>
+                        </div>
+                        <h3>Desenvolvimento Web</h3>
+                    </div>
+                    <p class="card-desc">
+                       Desenvolvemos sites e sistemas web voltados para empresas que precisam de soluções funcionais, confiáveis e integradas à sua infraestrutura.
+					   Nosso foco está na tecnologia, desempenho e estabilidade, e não em serviços de marketing ou publicidade.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="ph ph-check-circle"></i> Sites institucionais</li>
+                        <li><i class="ph ph-check-circle"></i> Sistemas web personalizados</li>
+                        <li><i class="ph ph-check-circle"></i> Integrações simples entre sistemas</li>
+                        <li><i class="ph ph-check-circle"></i> APIs e conexões com serviços externos</li>
+                    </ul>
+                </div>
+
+                <div class="service-detail-card scroll-reveal delay-3">
+                    <div class="card-header-row">
+                        <div class="card-icon-box">
+                            <i class="ph ph-cloud"></i>
+                        </div>
+                        <h3>Hospedagem de Sites</h3>
+                    </div>
+                    <p class="card-desc">
+                       Oferecemos hospedagem de sites em servidores próprios, com gerenciamento técnico e foco em desempenho e estabilidade. Diferente de hospedagens genéricas, nossos ambientes são pensados para empresas que precisam de mais controle, suporte e confiabilidade.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="ph ph-check-circle"></i> Hospedagem em VPS própria</li>
+                        <li><i class="ph ph-check-circle"></i> Gerenciamento do ambiente de hospedagem</li>
+                        <li><i class="ph ph-check-circle"></i> Migração de sites existentes</li>
+                        <li><i class="ph ph-check-circle"></i> Otimização básica de desempenho</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="plans-section">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: 60px;">
+                    <h2 class="section-title fade-in">
+                        Nossos <span class="text-gradient">Planos de Suporte</span>
+                    </h2>
+                    <p class="hero-description fade-in delay-1" style="max-width: 600px; margin: 16px auto 0;">
+                        Escolha o nível de gerenciamento ideal para o momento da sua empresa.
+                    </p>
+                </div>
+
+                <div class="plans-grid">
+
+                    <div class="plan-card featured scroll-reveal delay-1">
+                        <div class="popular-tag">Mais Popular</div>
+                        <div class="plan-header">
+                            <i class="ph ph-briefcase plan-icon"></i>
+                            <h3>Plano Profissional</h3>
+                            <span class="plan-subtitle">Controle e Prevenção</span>
+                        </div>
+                        <p class="plan-desc">
+                            Mais controle, prevenção e presença técnica para ambientes que exigem estabilidade.
+                        </p>
+                        <ul class="plan-features">
+                            <li><i class="ph ph-check"></i> Suporte remoto e visitas técnicas</li>
+                            <li><i class="ph ph-check"></i> Monitoramento de estações/serviços</li>
+                            <li><i class="ph ph-check"></i> Manutenção preventiva do ambiente</li>
+                            <li><i class="ph ph-check"></i> Servidores e firewall como adicionais</li>
+                        </ul>
+                        <div class="plan-footer">
+                            <i class="ph ph-users"></i> Indicado para mín. 8 computadores
+                        </div>
+                        <a href="https://wa.me/5517996445247?text=Tenho interesse no Plano Profissional" target="_blank" class="btn btn-primary full-width">Solicitar Proposta</a>
+                    </div>
+
+                    <div class="plan-card scroll-reveal delay-2">
+                        <div class="plan-header">
+                            <i class="ph ph-rocket-launch plan-icon"></i>
+                            <h3>Plano Avançado</h3>
+                            <span class="plan-subtitle">Gestão Completa</span>
+                        </div>
+                        <p class="plan-desc">
+                            Gestão completa da infraestrutura de TI com foco em disponibilidade, segurança e desempenho.
+                        </p>
+                        <ul class="plan-features">
+                            <li><i class="ph ph-check"></i> Gestão contínua de estações/servers</li>
+                            <li><i class="ph ph-check"></i> Firewall gerenciado e controle de rede</li>
+                            <li><i class="ph ph-check"></i> Monitoramento avançado 24/7</li>
+                            <li><i class="ph ph-check"></i> SLA prioritário e visão estratégica</li>
+                        </ul>
+                        <div class="plan-footer">
+                            <i class="ph ph-package"></i> Plano com pacote de ativos incluídos
+                        </div>
+                        <a href="https://wa.me/5517996445247?text=Tenho interesse no Plano Avançado" target="_blank" class="btn btn-outline full-width">Solicitar Proposta</a>
+                    </div>
+
+                    <div class="plan-card scroll-reveal delay-0">
+                        <div class="plan-header">
+                            <i class="ph ph-shield-check plan-icon"></i>
+                            <h3>Plano Essencial</h3>
+                            <span class="plan-subtitle">Suporte Remoto Essencial</span>
+                        </div>
+                        <p class="plan-desc">
+                            Suporte técnico remoto para manter suas estações funcionando com rapidez e previsibilidade.
+                        </p>
+                        <ul class="plan-features">
+                            <li><i class="ph ph-check"></i> Suporte remoto em horário comercial</li>
+                            <li><i class="ph ph-check"></i> Atendimento para usuários e estações</li>
+                            <li><i class="ph ph-check"></i> Registro e histórico de chamados</li>
+                            <li><i class="ph ph-check"></i> Ideal para mín. 5 computadores</li>
+                        </ul>
+                        <div class="plan-footer">
+                            <i class="ph ph-info"></i> Não inclui servidores ou firewall
+                        </div>
+                        <a href="https://wa.me/5517996445247?text=Tenho interesse no Plano Essencial" target="_blank" class="btn btn-outline full-width">Solicitar Proposta</a>
+                    </div>
+
+                    <div class="plan-card scroll-reveal delay-3">
+                        <div class="plan-header">
+                            <i class="ph ph-wrench plan-icon"></i>
+                            <h3>Projetos e Avulsos</h3>
+                            <span class="plan-subtitle">Sob Demanda</span>
+                        </div>
+                        <p class="plan-desc">
+                            Implantação de servidores, firewall, VPN e soluções sob demanda, sem contrato mensal.
+                        </p>
+                        <ul class="plan-features">
+                            <li><i class="ph ph-check"></i> Servidores Windows e Linux</li>
+                            <li><i class="ph ph-check"></i> Firewall pfSense e VPN</li>
+                            <li><i class="ph ph-check"></i> Projetos de rede e infraestrutura</li>
+                            <li><i class="ph ph-check"></i> Atendimento pontual sob demanda</li>
+                        </ul>
+                        <div class="plan-footer">
+                            <i class="ph ph-lightning"></i> Sem fidelidade ou contrato mensal
+                        </div>
+                        <a href="https://wa.me/5517996445247?text=Gostaria de cotar um projeto avulso" target="_blank" class="btn btn-outline full-width">Solicitar Cotação</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+        <div class="container cta-container scroll-reveal delay-0">
+            <h2 class="section-title">
+                Precisa de ajuda com algum <span class="text-gradient">serviço?</span>
+            </h2>
+            <p class="cta-description">
+                Nossa equipe está pronta para entender suas necessidades e oferecer a 
+                melhor solução.
+            </p>
+            <div class="cta-buttons">
+                <a href="./abrir-chamado.html" class="btn btn-primary lg">
+                    Abrir Chamado 
+                    <i class="ph ph-arrow-right"></i>
+                </a>
+                <a href="https://wa.me/5517996445247?text='Olá, gostaria de mais informações ou solicitar um orçamento'" class="btn btn-outline lg">
+                    Falar com Especialista
+                </a>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <footer class="footer" id="contato">
+        <div class="container">
+            <div class="footer-content">
+                
+                <div class="footer-col">
+                    <a href="index.html" class="logo-link" style="margin-bottom: 20px; display: inline-flex;">
+                        <div class="logo">
+                            <img src="./assets/img/logo.png" alt="Logo" class="logo-img">
+                            <span class="logo-text">Aveni<span class="blue-text">Tech</span></span>
+                        </div>
+                    </a>
+                    <p class="footer-text">
+                        Transformando negócios através da tecnologia. Soluções inovadoras para o seu crescimento.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Links Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="./index.html">Início</a></li>
+                        <li><a href="./servicos.html">Serviços</a></li>
+                        <li><a href="./contato.html">Contato</a></li>
+                        <li><a href="./abrir-chamado.html">Abrir Chamado</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Serviços</h3>
+                    <ul class="footer-links">
+                        <li><a href="./servicos.html">Desenvolvimento Web</a></li>
+                        <li><a href="./servicos.html">Infraestrutura de TI</a></li>
+                        <li><a href="./servicos.html">Hospedagem em Nuvem</a></li>
+                        <li><a href="./servicos.html">Suporte Técnico</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contato</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="ph ph-envelope"></i>
+                            contato@avenitech.com.br
+                        </li>
+                        <li>
+                            <i class="ph ph-phone"></i>
+                            (17) 99644-5247
+                        </li>
+                        <li>
+                            <i class="ph ph-map-pin"></i>
+                            Catanduva, SP
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aveni Tech. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cardModal" class="modal-overlay">
+        <div class="modal-content" id="modalContent">
+            <button class="close-btn" onclick="closeCardModal()">
+                <i class="ph ph-x"></i>
+            </button>
+            <div id="modalInner"></div>
+        </div>
+    </div>
+
+    <script src="./assets/js/script-v2.js"></script> 
+    <script src="./assets/js/servicos.js"></script> 
+    <script src="./assets/js/card.js"></script>
+    <a href="https://wa.me/17996445247" class="whatsapp-float" target="_blank">
+        <i class="ph ph-whatsapp-logo"></i>
+    </a>
+</body>
+</html>
